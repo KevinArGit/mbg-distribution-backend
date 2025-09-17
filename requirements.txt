@@ -1,0 +1,22 @@
+# Web framework
+Flask==3.0.3  
+
+# Database ORM
+SQLAlchemy==2.0.34  
+Flask-SQLAlchemy==3.1.1  
+
+# Migrations
+Flask-Migrate==4.0.7  
+alembic==1.13.2  
+
+# Database driver (choose depending on DB)
+psycopg2-binary==2.9.9   # for PostgreSQL
+# pymysql==1.1.1           # for MySQL/MariaDB
+# sqlite3 comes pre-installed with Python, no need to add
+
+# Environment variables
+python-dotenv==1.0.1  
+
+# Utils
+Werkzeug==3.0.4  
+
